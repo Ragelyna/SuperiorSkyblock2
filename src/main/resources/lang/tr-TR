@@ -1,0 +1,910 @@
+######################################################
+##                                                  ##
+##                SuperiorSkyblock 2                ##
+##                Developed by Ome_R                ##
+##                                                  ##
+######################################################
+
+# If you wish to create a new language file, please copy this one.
+# Make sure you give the name a correct language name.
+# https://www.oracle.com/technetwork/java/javase/java8locales-2095355.html
+# You can find a tutorial about configuring messages here:
+# https://wiki.bg-software.com/superiorskyblock/messages
+
+ADMIN_ADD_PLAYER: '&e&l(!) &7Oyuncu {0} başarıyla {1} adasının üyesi yapıldı.'
+ADMIN_ADD_PLAYER_NAME: '&e&l(!) &7Oyuncu {0} başarıyla {1} adasının üyesi yapıldı.'
+ADMIN_DEPOSIT_MONEY: '&e&lBanka | &7{1} adasının bankasına ${0} para yatırdınız.'
+ADMIN_DEPOSIT_MONEY_NAME: '&e&lBanka | &7{1} adasının bankasına ${0} para yatırdınız.'
+ADMIN_HELP_FOOTER: '&e&lSuperiorSkyblock &7Ome_R tarafından geliştirildi'
+ADMIN_HELP_HEADER: '&e&lSuperiorSkyblock &7Admin Komutları Listesi [{0}/{1}]:'
+ADMIN_HELP_LINE: '&e/{0} &f- &7{1}'
+ADMIN_HELP_NEXT_PAGE: '&e&lSuperiorSkyblock &7Sonraki sayfa için /is admin {0} kullanın.'
+ALREADY_IN_ISLAND: '&c&l(!) &7Zaten bir adanın üyesisiniz.'
+ALREADY_IN_ISLAND_OTHER: '&c&l(!) &7Bu oyuncu zaten adanızın üyesi.'
+BAN_ANNOUNCEMENT: '&e&l(!) &7{0} {1} tarafından adadan YASAKLANDI.'
+BAN_PLAYERS_WITH_LOWER_ROLE: '&c&l(!) &7Sadece sizden daha düşük ada rolüne sahip
+  oyuncuları yasaklayabilirsiniz.'
+BANK_DEPOSIT_CUSTOM: '&e&lBanka | &7Yatırmak istediğiniz miktarı yazın:'
+BANK_DEPOSIT_COMPLETED: Para Yatırma Tamamlandı
+BANK_LIMIT_EXCEED: '&c&l(!) &7Banka limitinizi aştınız.'
+BANK_WITHDRAW_CUSTOM: '&e&lBanka | &7Çekmek istediğiniz miktarı yazın:'
+BANK_WITHDRAW_COMPLETED: Para Çekme Tamamlandı
+BANNED_FROM_ISLAND: '&c&l(!) &7Bu adadan yasaklandınız.'
+BLOCK_COUNT_CHECK: '&e&l(!) &7Bu adada x{0} {1} bulunuyor.'
+BLOCK_COUNTS_CHECK: |
+  &e&l(!) &7Bu adada aşağıdaki bloklar bulunuyor:
+  &7{0}
+BLOCK_COUNTS_CHECK_EMPTY: '&e&l(!) &7Bu adada takip edilen blok bulunmuyor.'
+BLOCK_COUNTS_CHECK_MATERIAL: x{0} {1}
+BLOCK_LEVEL: '&e&lSeviye | &7{0} bloğunun seviyesi {1}.'
+BLOCK_LEVEL_WORTHLESS: '&e&lSeviye | &7{0} bloğu değersiz.'
+BLOCK_VALUE: '&e&lDeğer | &7{0} bloğunun değeri {1}.'
+BLOCK_VALUE_WORTHLESS: '&e&lDeğer | &7{0} bloğu değersiz.'
+BONUS_SET_SUCCESS: '&e&l(!) &7Ada bonusu başarıyla {0} olarak güncellendi.'
+BONUS_SYNC_ALL: '&e&l(!) &7Ada bonusu tüm adalara başarıyla senkronize edildi'
+BONUS_SYNC_NAME: '&e&l(!) &7Ada bonusu {0} adasına başarıyla senkronize edildi.'
+BONUS_SYNC: '&e&l(!) &7Ada bonusu {0} adasına başarıyla senkronize edildi.'
+BORDER_PLAYER_COLOR_NAME_BLUE: Mavi
+BORDER_PLAYER_COLOR_NAME_RED: Kırmızı
+BORDER_PLAYER_COLOR_NAME_GREEN: Yeşil
+BORDER_PLAYER_COLOR_UPDATED: '&e&lSınır | &7Kişisel sınır renginiz başarıyla {0} olarak
+  değiştirildi.'
+BUILD_OUTSIDE_ISLAND: '&c&l(!) &7Koruma alanınızın dışında inşaat yapamazsınız.'
+CANNOT_SET_ROLE: '&c&l(!) &7Oyuncunun rolünü {0} olarak ayarlayamazsınız.'
+CHANGE_PERMISSION_FOR_HIGHER_ROLE: '&c&l(!) &7Sadece sizden daha düşük ada rolüne
+  sahip oyuncuların izinlerini değiştirebilirsiniz.'
+CHANGED_BANK_LIMIT: '&e&lYükseltmeler | &7{0} adasının banka limiti başarıyla güncellendi.'
+CHANGED_BANK_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların banka limiti başarıyla
+  güncellendi.'
+CHANGED_BANK_LIMIT_NAME: '&e&lYükseltmeler | &7{0} adasının banka limiti başarıyla
+  güncellendi.'
+CHANGED_BIOME: '&e&l(!) &7Biom başarıyla {0} olarak değiştirildi. Değişiklikleri görmek
+  için sunucuya yeniden bağlanmanız gerekebilir.'
+CHANGED_BIOME_ALL: '&e&l(!) &7Tüm adaların biomu başarıyla {0} olarak değiştirildi.'
+CHANGED_BIOME_NAME: '&e&l(!) &7{1} adasının biomu başarıyla {0} olarak değiştirildi.'
+CHANGED_BIOME_OTHER: '&e&l(!) &7{1} adasının biomu başarıyla {0} olarak değiştirildi.'
+CHANGED_BLOCK_AMOUNT: '&e&lBloklar | &7{0} konumundaki blok miktarı başarıyla {1}
+  olarak değiştirildi.'
+CHANGED_BLOCK_LIMIT: '&e&lYükseltmeler | &7{1} adasının {0} Blok limiti başarıyla
+  güncellendi.'
+CHANGED_BLOCK_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların {0} Blok limiti başarıyla
+  güncellendi.'
+CHANGED_BLOCK_LIMIT_NAME: '&e&lYükseltmeler | &7{1} adasının {0} Blok limiti başarıyla
+  güncellendi.'
+CHANGED_CHEST_SIZE: '&e&lSandık | &7{2} adasının #{0} sayfasındaki satır sayısı başarıyla
+  {1} olarak güncellendi.'
+CHANGED_CHEST_SIZE_ALL: '&e&lSandık | &7Tüm adaların #{0} sayfasındaki satır sayısı
+  başarıyla {1} olarak güncellendi.'
+CHANGED_CHEST_SIZE_NAME: '&e&lSandık | &7{2} adasının #{0} sayfasındaki satır sayısı
+  başarıyla {1} olarak güncellendi.'
+CHANGED_COOP_LIMIT: '&e&lYükseltmeler | &7{0} adasının coop oyuncu limiti başarıyla
+  güncellendi.'
+CHANGED_COOP_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların coop oyuncu limiti başarıyla
+  güncellendi.'
+CHANGED_COOP_LIMIT_NAME: '&e&lYükseltmeler | &7{0} adasının coop oyuncu limiti başarıyla
+  güncellendi.'
+CHANGED_CROP_GROWTH: '&e&lYükseltmeler | &7{0} adasının ekin büyüme çarpanı başarıyla
+  güncellendi.'
+CHANGED_CROP_GROWTH_ALL: '&e&lYükseltmeler | &7Tüm adaların ekin büyüme çarpanı başarıyla
+  güncellendi.'
+CHANGED_CROP_GROWTH_NAME: '&e&lYükseltmeler | &7{0} adasının ekin büyüme çarpanı başarıyla
+  güncellendi.'
+CHANGED_DISCORD: '&e&l(!) &7Ada discord adresi başarıyla {0} olarak değiştirildi.'
+CHANGED_ENTITY_LIMIT: '&e&lYükseltmeler | &7{1} adasının {0} varlık limiti başarıyla
+  güncellendi.'
+CHANGED_ENTITY_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların {0} varlık limiti başarıyla
+  güncellendi.'
+CHANGED_ENTITY_LIMIT_NAME: '&e&lYükseltmeler | &7{1} adasının {0} varlık limiti başarıyla
+  güncellendi.'
+CHANGED_ISLAND_EFFECT_LEVEL: '&e&lYükseltmeler | &7{1} adasının {0} ada etkisi seviyesi
+  başarıyla güncellendi.'
+CHANGED_ISLAND_EFFECT_LEVEL_ALL: '&e&lYükseltmeler | &7Tüm adaların {0} ada etkisi
+  seviyesi başarıyla güncellendi.'
+CHANGED_ISLAND_EFFECT_LEVEL_NAME: '&e&lYükseltmeler | &7{1} adasının {0} ada etkisi
+  seviyesi başarıyla güncellendi.'
+CHANGED_ISLAND_SIZE: '&e&lYükseltmeler | &7{0} adasının boyutu başarıyla güncellendi.'
+CHANGED_ISLAND_SIZE_ALL: '&e&lYükseltmeler | &7Tüm adaların boyutu başarıyla güncellendi.'
+CHANGED_ISLAND_SIZE_NAME: '&e&lYükseltmeler | &7{0} adasının boyutu başarıyla güncellendi.'
+CHANGED_ISLAND_SIZE_BUILD_OUTSIDE: '&7&oOyuncular adalarının dışında inşaat yapabiliyor,
+  bu yüzden ada boyutunun etkisi yok. Bu özelliği config dosyasından kapatabilirsiniz,
+  böylece ada boyutu tekrar etkili olacak.'
+CHANGED_LANGUAGE: '&e&lDil | &7Başarıyla dili Türkçe olarak ayarladınız.'
+CHANGED_MOB_DROPS: '&e&lYükseltmeler | &7{0} adasının mob düşürme çarpanı başarıyla
+  güncellendi.'
+CHANGED_MOB_DROPS_ALL: '&e&lYükseltmeler | &7Tüm adaların mob düşürme çarpanı başarıyla
+  güncellendi.'
+CHANGED_MOB_DROPS_NAME: '&e&lYükseltmeler | &7{0} adasının mob düşürme çarpanı başarıyla
+  güncellendi.'
+CHANGED_NAME: '&e&l(!) &7Ada adınızı {0} olarak değiştirdiniz.'
+CHANGED_NAME_OTHER: '&e&l(!) &7{0} adasının adını {1} olarak değiştirdiniz.'
+CHANGED_NAME_OTHER_NAME: '&e&l(!) &7{0} adasının adını {1} olarak değiştirdiniz.'
+CHANGED_PAYPAL: '&e&l(!) &7Ada paypal adresi başarıyla {0} olarak değiştirildi.'
+CHANGED_ROLE_LIMIT: '&e&lYükseltmeler | &7{1} adasının {0} rol limiti başarıyla güncellendi.'
+CHANGED_ROLE_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların {0} rol limiti başarıyla
+  güncellendi.'
+CHANGED_ROLE_LIMIT_NAME: '&e&lYükseltmeler | &7{1} adasının {0} rol limiti başarıyla
+  güncellendi.'
+CHANGED_SPAWNER_RATES: '&e&lYükseltmeler | &7{0} adasının spawner oranları çarpanı
+  başarıyla güncellendi.'
+CHANGED_SPAWNER_RATES_ALL: '&e&lYükseltmeler | &7Tüm adaların spawner oranları çarpanı
+  başarıyla güncellendi.'
+CHANGED_SPAWNER_RATES_NAME: '&e&lYükseltmeler | &7{0} adasının spawner oranları çarpanı
+  başarıyla güncellendi.'
+CHANGED_TEAM_LIMIT: '&e&lYükseltmeler | &7{0} adasının takım limiti başarıyla güncellendi.'
+CHANGED_TEAM_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların takım limiti başarıyla
+  güncellendi.'
+CHANGED_TEAM_LIMIT_NAME: '&e&lYükseltmeler | &7{0} adasının takım limiti başarıyla
+  güncellendi.'
+CHANGED_TELEPORT_LOCATION: '&e&l(!) &7Işınlanma konumu başarıyla güncellendi.'
+CHANGED_WARPS_LIMIT: '&e&lYükseltmeler | &7{0} adasının warp limiti başarıyla güncellendi.'
+CHANGED_WARPS_LIMIT_ALL: '&e&lYükseltmeler | &7Tüm adaların warp limiti başarıyla
+  güncellendi.'
+CHANGED_WARPS_LIMIT_NAME: '&e&lYükseltmeler | &7{0} adasının warp limiti başarıyla
+  güncellendi.'
+COMMAND_ARGUMENT_ALL_ISLANDS: '*'
+COMMAND_ARGUMENT_ALL_PLAYERS: '*'
+COMMAND_ARGUMENT_AMOUNT: miktar
+COMMAND_ARGUMENT_BIOME: biom
+COMMAND_ARGUMENT_BORDER_COLOR: sınır-rengi
+COMMAND_ARGUMENT_COMMAND: komut...
+COMMAND_ARGUMENT_DISCORD: discord...
+COMMAND_ARGUMENT_EFFECT: iksir-etkisi
+COMMAND_ARGUMENT_EMAIL: e-posta
+COMMAND_ARGUMENT_ENTITY: varlık
+COMMAND_ARGUMENT_ISLAND_NAME: ada-adı
+COMMAND_ARGUMENT_ISLAND_ROLE: ada-rolü
+COMMAND_ARGUMENT_LEADER: lider
+COMMAND_ARGUMENT_LEVEL: seviye
+COMMAND_ARGUMENT_LIMIT: limit
+COMMAND_ARGUMENT_MATERIAL: malzeme
+COMMAND_ARGUMENT_MENU: menü-adı
+COMMAND_ARGUMENT_MESSAGE: mesaj...
+COMMAND_ARGUMENT_MISSION_NAME: görev-adı
+COMMAND_ARGUMENT_MODULE_NAME: modül-adı
+COMMAND_ARGUMENT_MULTIPLIER: çarpan
+COMMAND_ARGUMENT_NAME: ad
+COMMAND_ARGUMENT_NEW_LEADER: yeni-lider
+COMMAND_ARGUMENT_PAGE: sayfa
+COMMAND_ARGUMENT_PATH: yol
+COMMAND_ARGUMENT_PERMISSION: izin
+COMMAND_ARGUMENT_PLAYER_NAME: oyuncu-adı
+COMMAND_ARGUMENT_PRIVATE: özel
+COMMAND_ARGUMENT_RATING: değerlendirme
+COMMAND_ARGUMENT_ROWS: satırlar
+COMMAND_ARGUMENT_SCHEMATIC_NAME: şematik-adı
+COMMAND_ARGUMENT_SCHEMATIC_SAVE_AIR: hava-kaydet
+COMMAND_ARGUMENT_SETTINGS: ayarlar
+COMMAND_ARGUMENT_SIZE: boyut
+COMMAND_ARGUMENT_TIME: zaman
+COMMAND_ARGUMENT_TITLE_DURATION: süre
+COMMAND_ARGUMENT_TITLE_FADE_IN: giriş
+COMMAND_ARGUMENT_TITLE_FADE_OUT: çıkış
+COMMAND_ARGUMENT_UPGRADE_NAME: yükseltme-adı
+COMMAND_ARGUMENT_VALUE: değer
+COMMAND_ARGUMENT_WARP_NAME: warp-adı
+COMMAND_ARGUMENT_WARP_CATEGORY: warp-kategorisi
+COMMAND_ARGUMENT_WORLD: dünya
+COMMAND_COOLDOWN_FORMAT: '&c&l(!) &7Bu komutu sadece {0} sonra kullanabilirsiniz.'
+COMMAND_DESCRIPTION_ACCEPT: Bir oyuncudan gelen daveti kabul et.
+COMMAND_DESCRIPTION_ADMIN: Admin komutlarını kullan.
+COMMAND_DESCRIPTION_ADMIN_ADD: Bir kullanıcıyı adaya ekle.
+COMMAND_DESCRIPTION_ADMIN_ADD_BLOCK_LIMIT: Başka bir oyuncunun adasının blok limitini
+  artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_BONUS: Bir oyuncuya bonus ekle.
+COMMAND_DESCRIPTION_ADMIN_ADD_COOP_LIMIT: Başka bir oyuncunun adasının coop oyuncu
+  limitini artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_CROP_GROWTH: Başka bir oyuncunun adasının ekin büyüme
+  çarpanını artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_EFFECT: Başka bir oyuncunun adasına ada etkisi ekle.
+COMMAND_DESCRIPTION_ADMIN_ADD_ENTITY_LIMIT: Başka bir oyuncunun adasının varlık limitini
+  artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_GENERATOR: Çakıltaşı üreteci için bir malzemenin yüzdesini
+  ekle.
+COMMAND_DESCRIPTION_ADMIN_ADD_MOB_DROPS: Başka bir oyuncunun adasının mob düşürme
+  çarpanını artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_SIZE: Başka bir oyuncunun ada boyutunu genişlet.
+COMMAND_DESCRIPTION_ADMIN_ADD_SPAWNER_RATES: Başka bir oyuncunun adasının spawner
+  oranları çarpanını artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_TEAM_LIMIT: Başka bir oyuncunun adasının üye limitini
+  artır.
+COMMAND_DESCRIPTION_ADMIN_ADD_WARPS_LIMIT: Bir adanın warp limitini artır.
+COMMAND_DESCRIPTION_ADMIN_BONUS: Bir oyuncuya bonus ver.
+COMMAND_DESCRIPTION_ADMIN_BYPASS: Bypass modunu aç/kapat.
+COMMAND_DESCRIPTION_ADMIN_CHEST: Başka bir adanın sandığını aç.
+COMMAND_DESCRIPTION_ADMIN_CLEAR_GENERATOR: Belirli bir adanın üreteç oranlarını temizle.
+COMMAND_DESCRIPTION_ADMIN_CLOSE: Bir adayı halka kapat.
+COMMAND_DESCRIPTION_ADMIN_CMD_ALL: Tüm ada üyeleri için bir komut çalıştır.
+COMMAND_DESCRIPTION_ADMIN_COUNT: Belirli bir adada blok sayısını kontrol et.
+COMMAND_DESCRIPTION_ADMIN_DATA: Oyuncuların veya adaların kalıcı verileriyle etkileşim
+  kur.
+COMMAND_DESCRIPTION_ADMIN_DEBUG: Debug çıktılarını aç/kapat.
+COMMAND_DESCRIPTION_ADMIN_DEL_WARP: Bir adanın warpini sil.
+COMMAND_DESCRIPTION_ADMIN_DEMOTE: Başka bir oyuncunun adasında bir üyeyi düşür.
+COMMAND_DESCRIPTION_ADMIN_DEPOSIT: Başka bir oyuncunun ada bankasına para yatır.
+COMMAND_DESCRIPTION_ADMIN_DISBAND: Başka bir oyuncunun adasını kalıcı olarak dağıt.
+COMMAND_DESCRIPTION_ADMIN_GIVE_DISBANDS: Bir oyuncuya dağıtma hakkı ver.
+COMMAND_DESCRIPTION_ADMIN_IGNORE: Bir adayı en iyi adalar listesinden çıkar.
+COMMAND_DESCRIPTION_ADMIN_JOIN: Davet olmadan bir adaya katıl.
+COMMAND_DESCRIPTION_ADMIN_KICK: Bir oyuncuyu adasından çıkar.
+COMMAND_DESCRIPTION_ADMIN_MODULES: Eklentinin modüllerini yönet.
+COMMAND_DESCRIPTION_ADMIN_MISSION: Bir oyuncu için bir görevin durumunu değiştir.
+COMMAND_DESCRIPTION_ADMIN_MSG: Bir oyuncuya ön ek olmadan mesaj gönder.
+COMMAND_DESCRIPTION_ADMIN_MSG_ALL: Tüm ada üyelerine ön ek olmadan mesaj gönder.
+COMMAND_DESCRIPTION_ADMIN_NAME: Bir adanın adını değiştir.
+COMMAND_DESCRIPTION_ADMIN_OPEN: Bir adayı halka aç.
+COMMAND_DESCRIPTION_ADMIN_OPEN_MENU: Bir oyuncu için özel menü aç.
+COMMAND_DESCRIPTION_ADMIN_PROMOTE: Başka bir oyuncunun adasında bir üyeyi yükselt.
+COMMAND_DESCRIPTION_ADMIN_PURGE: Adaları temizle.
+COMMAND_DESCRIPTION_ADMIN_RANKUP: Bir adanın yükseltmesini seviye atlat.
+COMMAND_DESCRIPTION_ADMIN_RECALC: Bir adanın değerini yeniden hesapla.
+COMMAND_DESCRIPTION_ADMIN_RELOAD: Eklentinin tüm yapılandırmalarını ve görevlerini
+  yeniden yükle.
+COMMAND_DESCRIPTION_ADMIN_REMOVE_BLOCK_LIMIT: Bir adadan blok limitini kaldır.
+COMMAND_DESCRIPTION_ADMIN_REMOVE_RATINGS: Bir oyuncunun verdiği tüm değerlendirmeleri
+  kaldır.
+COMMAND_DESCRIPTION_ADMIN_RESET_WORLD: Bir adanın dünyasını sıfırla.
+COMMAND_DESCRIPTION_ADMIN_SCHEMATIC: Eklenti için şematikler oluştur.
+COMMAND_DESCRIPTION_ADMIN_SET_BANK_LIMIT: Bir adaya banka limiti ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_BIOME: Bir adanın biomunu ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_BLOCK_AMOUNT: Belirli bir konumdaki blok miktarını ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_BLOCK_LIMIT: Başka bir oyuncunun adasına blok limiti
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_CHEST_ROW: Başka bir oyuncunun adasının sandık satırlarını
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_COOP_LIMIT: Başka bir oyuncunun adasının coop oyuncu
+  limitini ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_CROP_GROWTH: Başka bir oyuncunun adasının ekin büyüme
+  çarpanını ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_DISBANDS: Bir oyuncunun ada dağıtma miktarını ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_EFFECT: Başka bir oyuncunun adasının ada etkisi seviyesini
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_ENTITY_LIMIT: Başka bir oyuncunun adasının varlık limitini
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_LEADER: Bir adayı başka birine transfer et.
+COMMAND_DESCRIPTION_ADMIN_SET_MOB_DROPS: Başka bir oyuncunun adasının mob düşürme
+  çarpanını ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_PERMISSION: Tüm adalar için bir izin için gerekli rolü
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_RATE: Başka bir oyuncunun değerlendirmesini ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_ROLE_LIMIT: Başka bir oyuncunun adasının rol limitini
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_SETTINGS: Belirli bir adanın ayarlarını aç/kapat.
+COMMAND_DESCRIPTION_ADMIN_SET_GENERATOR: Çakıltaşı üreteci için bir malzemenin yüzdesini
+  değiştir.
+COMMAND_DESCRIPTION_ADMIN_SET_SIZE: Başka bir oyuncunun ada boyutunu değiştir.
+COMMAND_DESCRIPTION_ADMIN_SET_SPAWN: Sunucunun spawn konumunu ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_SPAWNER_RATES: Başka bir oyuncunun adasının spawner
+  oranları çarpanını ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_TEAM_LIMIT: Başka bir oyuncunun adasının üye limitini
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_UPGRADE: Başka bir oyuncunun adasının yükseltme seviyesini
+  ayarla.
+COMMAND_DESCRIPTION_ADMIN_SET_WARPS_LIMIT: Bir adanın warp limitini ayarla.
+COMMAND_DESCRIPTION_ADMIN_SETTINGS: Eklenti ayarları düzenleyicisini aç.
+COMMAND_DESCRIPTION_ADMIN_SHOW: Bir ada hakkında bilgi al.
+COMMAND_DESCRIPTION_ADMIN_SPAWN: Spawn konumuna ışınlan.
+COMMAND_DESCRIPTION_ADMIN_SPY: Chat spy modunu aç/kapat
+COMMAND_DESCRIPTION_ADMIN_STATS: Eklenti hakkında istatistikleri göster.
+COMMAND_DESCRIPTION_ADMIN_SYNC_BONUS: Bir adanın bonusunu oluşturulan dünyalarla senkronize
+  et.
+COMMAND_DESCRIPTION_ADMIN_SYNC_UPGRADES: Bir adanın yükseltme değerlerini senkronize
+  et.
+COMMAND_DESCRIPTION_ADMIN_TELEPORT: Diğer adalara ışınlan.
+COMMAND_DESCRIPTION_ADMIN_TITLE: Bir oyuncuya başlık gönder.
+COMMAND_DESCRIPTION_ADMIN_TITLE_ALL: Tüm ada üyelerine başlık gönder.
+COMMAND_DESCRIPTION_ADMIN_UNIGNORE: Bir adayı en iyi adalar listesinden çıkar.
+COMMAND_DESCRIPTION_ADMIN_UNLOCK_WORLD: Bir adanın dünyasını kilidini aç.
+COMMAND_DESCRIPTION_ADMIN_WITHDRAW: Başka bir oyuncunun ada bankasından para çek.
+COMMAND_DESCRIPTION_BALANCE: Bir ada bankasındaki para miktarını kontrol et.
+COMMAND_DESCRIPTION_BAN: Bir oyuncuyu adanızdan yasakla.
+COMMAND_DESCRIPTION_BANK: Adanın bankasını aç.
+COMMAND_DESCRIPTION_BIOME: Adanın biomunu değiştir.
+COMMAND_DESCRIPTION_BORDER: Adaların sınır rengini değiştir.
+COMMAND_DESCRIPTION_CHEST: Adanın sandığını aç.
+COMMAND_DESCRIPTION_CLOSE: Adayı halka kapat.
+COMMAND_DESCRIPTION_COOP: Bir oyuncuyu adanıza co-op olarak ekle.
+COMMAND_DESCRIPTION_COOPS: Coops menüsünü aç.
+COMMAND_DESCRIPTION_COUNTS: Adanızdaki blok sayılarını gör.
+COMMAND_DESCRIPTION_CREATE: Yeni bir ada oluştur.
+COMMAND_DESCRIPTION_DEL_WARP: Bir ada warpini sil.
+COMMAND_DESCRIPTION_DEMOTE: Adanızdaki bir üyeyi düşür.
+COMMAND_DESCRIPTION_DEPOSIT: Kişisel hesabınızdan ada bankasına para yatır.
+COMMAND_DESCRIPTION_DISBAND: Adanızı kalıcı olarak dağıt.
+COMMAND_DESCRIPTION_EXPEL: Bir ziyaretçiyi adanızdan çıkar.
+COMMAND_DESCRIPTION_FLY: Ada uçuşunu aç/kapat.
+COMMAND_DESCRIPTION_HELP: Tüm komutların listesi.
+COMMAND_DESCRIPTION_INVITE: Bir oyuncuyu adanıza davet et.
+COMMAND_DESCRIPTION_KICK: Bir oyuncuyu adanızdan çıkar.
+COMMAND_DESCRIPTION_LANG: Kişisel dilinizi değiştir.
+COMMAND_DESCRIPTION_LEAVE: Adanızdan ayrıl.
+COMMAND_DESCRIPTION_MEMBERS: Üyeler menüsünü aç.
+COMMAND_DESCRIPTION_MISSION: Bir görevi tamamla.
+COMMAND_DESCRIPTION_MISSIONS: Görevler menüsünü aç.
+COMMAND_DESCRIPTION_NAME: Adanızın adını değiştir.
+COMMAND_DESCRIPTION_OPEN: Adayı halka aç.
+COMMAND_DESCRIPTION_PANEL: Ada panelini aç.
+COMMAND_DESCRIPTION_PARDON: Bir oyuncunun adanızdan yasağını kaldır.
+COMMAND_DESCRIPTION_PERMISSIONS: Bir ada rolü için tüm izinleri al.
+COMMAND_DESCRIPTION_PROMOTE: Adanızdaki bir üyeyi yükselt.
+COMMAND_DESCRIPTION_RANKUP: Bir yükseltmeyi seviye atlat.
+COMMAND_DESCRIPTION_RATE: Bir adayı değerlendir.
+COMMAND_DESCRIPTION_RATINGS: Tüm ada değerlendirmelerini göster.
+COMMAND_DESCRIPTION_SETTINGS: Ayarlar menüsünü aç.
+COMMAND_DESCRIPTION_RECALC: Ada değerini yeniden hesapla.
+COMMAND_DESCRIPTION_SET_DISCORD: Ada ödemeleri için adanın discord adresini ayarla.
+COMMAND_DESCRIPTION_SET_PAYPAL: Ada ödemeleri için adanın paypal e-posta adresini
+  ayarla.
+COMMAND_DESCRIPTION_SET_ROLE: Adanızdaki bir oyuncunun rolünü değiştir.
+COMMAND_DESCRIPTION_SET_TELEPORT: Adanızın ışınlanma konumunu değiştir.
+COMMAND_DESCRIPTION_SET_WARP: Yeni bir ada warpi oluştur.
+COMMAND_DESCRIPTION_SHOW: Bir ada hakkında bilgi al.
+COMMAND_DESCRIPTION_TEAM: Ada üyelerinin durumu hakkında bilgi al.
+COMMAND_DESCRIPTION_TEAM_CHAT: Takım chat modunu aç/kapat.
+COMMAND_DESCRIPTION_TELEPORT: Adanıza ışınlan.
+COMMAND_DESCRIPTION_TOGGLE: Ada sınırlarını ve yığılmış blok yerleşimlerini aç/kapat.
+COMMAND_DESCRIPTION_TOP: En iyi adalar panelini aç.
+COMMAND_DESCRIPTION_TRANSFER: Adanızın liderliğini transfer et.
+COMMAND_DESCRIPTION_UNCOOP: Bir oyuncuyu adanızdan co-op üyeliğinden çıkar.
+COMMAND_DESCRIPTION_UPGRADE: Yükseltmeler panelini aç.
+COMMAND_DESCRIPTION_VALUE: Bir bloğun değer değerini al.
+COMMAND_DESCRIPTION_VALUES: Değerler menüsünü aç.
+COMMAND_DESCRIPTION_VISIT: Bir adanın ziyaretçi konumuna ışınlan.
+COMMAND_DESCRIPTION_VISITORS: Ziyaretçiler menüsünü aç.
+COMMAND_DESCRIPTION_WARP: Bir ada warpine ışınlan.
+COMMAND_DESCRIPTION_WARPS: Warps menüsünü aç.
+COMMAND_DESCRIPTION_WITHDRAW: Ada bankasından kişisel hesabınıza para çek.
+COMMAND_USAGE: '&cKullanım: /{0}'
+COOP_ANNOUNCEMENT: '&e&l(!) &7{0} {1} oyuncusunu co-op üyesi olarak ekledi.'
+COOP_BANNED_PLAYER: '&c&l(!) &7Bu oyuncu adadan yasaklı ve co-op olamaz.'
+COOP_LIMIT_EXCEED: '&c&l(!) &7Adanın sahip olabileceği maksimum co-op oyuncu sayısına
+  ulaştınız.'
+CREATE_ISLAND: '&e&l(!) &7{0} konumunda yeni bir ada oluşturuldu, {1}ms sürdü.'
+CREATE_ISLAND_FAILURE: '&c&l(!) &7Adanız oluşturulurken bir hata oluştu. Lütfen sorunu
+  araştırması için yönetici ile iletişime geçin.'
+CREATE_WORLD_FAILURE: '&c&l(!) &7Dünyanız oluşturulurken bir hata oluştu. Lütfen sorunu
+  araştırması için yönetici ile iletişime geçin.'
+DEBUG_MODE_DISABLED: '&e&lDebug | &7Debug modu &cKAPALI&7 olarak ayarlandı.'
+DEBUG_MODE_ENABLED: '&e&lDebug | &7Debug modu &aAÇIK&7 olarak ayarlandı.'
+DEBUG_MODE_FILTER_ADD: '&e&lDebug | &7Debug filtresi {0} &aAÇIK&7 olarak ayarlandı.'
+DEBUG_MODE_FILTER_CLEAR: '&e&lDebug | &7Tüm debug filtreleri &cKAPALI&7 olarak ayarlandı.'
+DEBUG_MODE_FILTER_REMOVE: '&e&lDebug | &7Debug filtresi {0} &cKAPALI&7 olarak ayarlandı.'
+DELETE_WARP: '&e&l(!) &7{0} warpini sildiniz.'
+DELETE_WARP_SIGN_BROKE: '&7&oBu warp için bir tabela vardı, kırıldı...'
+DEMOTE_LEADER: '&c&l(!) &7Ada liderlerini düşüremezsiniz.'
+DEMOTE_PLAYERS_WITH_LOWER_ROLE: '&c&l(!) &7Sadece sizden daha düşük ada rolüne sahip
+  oyuncuları düşürebilirsiniz.'
+DEMOTED_MEMBER: '&e&l(!) &7{0} oyuncusunu adasında {1} olarak düşürdünüz.'
+DEPOSIT_ANNOUNCEMENT: '&e&lBanka | &7{0} ada bankasına ${1} para yatırdı!'
+DEPOSIT_ERROR: '&c&l(!) &7{0}.'
+DESTROY_OUTSIDE_ISLAND: '&c&l(!) &7Koruma alanınızın dışında yıkım yapamazsınız.'
+DISBAND_ANNOUNCEMENT: '&e&l(!) &7Adanız {0} tarafından dağıtıldı.'
+DISBAND_GIVE: '&e&l(!) &7{0} dağıtma hakkı aldınız.'
+DISBAND_GIVE_ALL: '&e&l(!) &7Tüm oyunculara {0} dağıtma hakkı verdiniz.'
+DISBAND_GIVE_OTHER: '&e&l(!) &7{1} oyuncusuna {0} dağıtma hakkı verdiniz.'
+DISBAND_ISLAND_BALANCE_REFUND: '&7&oAdanız dağıtıldı ve ada bankasından ${0} dolar
+  hesabınıza iade edildi'
+DISBAND_SET: '&e&l(!) &7Dağıtma sayınız {0} olarak ayarlandı.'
+DISBAND_SET_ALL: '&e&l(!) &7Tüm oyuncuların dağıtma sayısını {0} olarak ayarladınız.'
+DISBAND_SET_OTHER: '&e&l(!) &7{0} oyuncusunun dağıtma sayısını {1} olarak ayarladınız.'
+DISBANDED_ISLAND: '&e&l(!) &7Adanızı dağıttınız.'
+DISBANDED_ISLAND_OTHER: '&e&l(!) &7{0} adasını dağıttınız.'
+DISBANDED_ISLAND_OTHER_NAME: '&e&l(!) &7{0} adasını dağıttınız.'
+ENTER_PVP_ISLAND: '&7&oPVP etkin olan bir adaya ışınlandınız. Gelecek 10 saniye boyunca
+  PVP''ye karşı bağışıklığınız var...'
+EXPELLED_PLAYER: '&e&l(!) &7{0} oyuncusu adadan çıkarıldı.'
+FORMAT_QUAD: Q
+FORMAT_TRILLION: T
+FORMAT_BILLION: B
+FORMAT_MILLION: M
+FORMAT_THOUSANDS: K
+FORMAT_SECONDS_NAME: saniye
+FORMAT_SECOND_NAME: saniye
+FORMAT_MINUTES_NAME: dakika
+FORMAT_MINUTE_NAME: dakika
+FORMAT_HOURS_NAME: saat
+FORMAT_HOUR_NAME: saat
+FORMAT_DAYS_NAME: gün
+FORMAT_DAY_NAME: gün
+GENERATOR_CLEARED: '&e&l(!) &7{0} adasının üreteç miktarları başarıyla temizlendi.'
+GENERATOR_CLEARED_NAME: '&e&l(!) &7{0} adasının üreteç miktarları başarıyla temizlendi.'
+GENERATOR_CLEARED_ALL: '&e&l(!) &7Tüm adaların üreteç miktarları başarıyla temizlendi.'
+GENERATOR_UPDATED: '&e&l(!) &7{0} malzemesinin üreteç miktarı {1} adasına başarıyla
+  güncellendi.'
+GENERATOR_UPDATED_NAME: '&e&l(!) &7{0} malzemesinin üreteç miktarı {1} adasına başarıyla
+  güncellendi.'
+GENERATOR_UPDATED_ALL: '&e&l(!) &7{0} malzemesinin üreteç miktarı tüm adalara başarıyla
+  güncellendi.'
+GLOBAL_COMMAND_EXECUTED: '&e&l(!) &7Komut {0} adasının üyeleri üzerinde başarıyla
+  çalıştırıldı!'
+GLOBAL_COMMAND_EXECUTED_NAME: '&e&l(!) &7Komut {0} adasının üyeleri üzerinde başarıyla
+  çalıştırıldı!'
+GLOBAL_MESSAGE_SENT: '&e&l(!) &7Mesaj {0} adasının üyelerine başarıyla gönderildi!'
+GLOBAL_MESSAGE_SENT_NAME: '&e&l(!) &7Mesaj {0} adasının üyelerine başarıyla gönderildi!'
+GLOBAL_TITLE_SENT: '&e&l(!) &7Başlık {0} adasının üyelerine başarıyla gönderildi!'
+GLOBAL_TITLE_SENT_NAME: '&e&l(!) &7Başlık {0} adasının üyelerine başarıyla gönderildi!'
+GOT_BANNED: '&e&l(!) &7{0} adasından YASAKLANDINIZ.'
+GOT_DEMOTED: '&e&l(!) &7Adanızda {0} olarak düşürüldünüz.'
+GOT_EXPELLED: '&e&l(!) &7&o{0} tarafından adadan çıkarıldınız.'
+GOT_INVITE: '&e&l(!) &7{0} sizi adasına davet etti.'
+GOT_INVITE_TOOLTIP: '&7Daveti kabul etmek için mesaja tıklayın.'
+GOT_KICKED: '&e&l(!) &7{0} tarafından adanızdan çıkarıldınız.'
+GOT_PROMOTED: '&e&l(!) &7Adanızda {0} olarak yükseltildiniz.'
+GOT_REVOKED: '&e&l(!) &7{0} adasına davet edilme hakkınızı geri aldı.'
+GOT_UNBANNED: '&e&l(!) &7{0} adasından YASAK KALDIRILDI.'
+HIT_ISLAND_MEMBER: '&c&l(!) &7Ada üyelerinize vurduramazsınız.'
+HIT_PLAYER_IN_ISLAND: '&c&l(!) &7Adaların içindeki oyunculara vurduramazsınız.'
+IGNORED_ISLAND: '&e&l(!) &7{0} adası artık en iyi adalar listesinden çıkarıldı.'
+IGNORED_ISLAND_NAME: '&e&l(!) &7{0} adası artık en iyi adalar listesinden çıkarıldı.'
+INTERACT_OUTSIDE_ISLAND: '&c&l(!) &7Koruma alanınızın dışında etkileşim kuramazsınız.'
+INVALID_AMOUNT: '&c&l(!) &7Geçersiz miktar {0}.'
+INVALID_BIOME: '&c&l(!) &7Geçersiz biom {0}.'
+INVALID_BLOCK: '&c&l(!) &7Geçersiz blok konumu {0}.'
+INVALID_BORDER_COLOR: '&c&l(!) &7Geçersiz sınır rengi {0}.'
+INVALID_EFFECT: '&c&l(!) &7Geçersiz etki {0}.'
+INVALID_ENTITY: '&c&l(!) &7Geçersiz varlık {0}.'
+INVALID_ENVIRONMENT: '&c&l(!) &7Geçersiz dünya {0}.'
+INVALID_INTERVAL: '&c&l(!) &7Geçersiz aralık {0}.'
+INVALID_ISLAND: '&c&l(!) &7Bir adanız yok.'
+INVALID_ISLAND_LOCATION: '&c&l(!) &7Konumunuzda ada bulunmuyor.'
+INVALID_ISLAND_OTHER: '&c&l(!) &7{0} oyuncusunun adası yok.'
+INVALID_ISLAND_OTHER_NAME: '&c&l(!) &7{0} adında ada bulunmuyor.'
+INVALID_ISLAND_PERMISSION: |
+  &c&l(!) &7Ada izni {0} bulunamadı.
+  &c&l(!) &7Ada İzinleri: {1}
+INVALID_LEVEL: '&c&l(!) &7Geçersiz seviye {0}.'
+INVALID_LIMIT: '&c&l(!) &7Geçersiz limit {0}.'
+INVALID_MATERIAL: '&c&l(!) &7Geçersiz malzeme {0}.'
+INVALID_MATERIAL_DATA: '&c&l(!) &7Geçersiz malzeme-veri {0}.'
+INVALID_MISSION: '&c&l(!) &7Geçersiz görev {0}.'
+INVALID_MODULE: '&c&l(!) &7Geçersiz modül {0}.'
+INVALID_MULTIPLIER: '&c&l(!) &7Geçersiz çarpan {0}.'
+INVALID_PAGE: '&c&l(!) &7Geçersiz sayfa {0}.'
+INVALID_PERCENTAGE: '&c&l(!) &7Yüzde 0 ile 100 arasında olmalıdır.'
+INVALID_PLAYER: '&c&l(!) &7{0} adında oyuncu bulunamadı'
+INVALID_RATE: |
+  &c&l(!) &7{0} adında değerlendirme bulunamadı.
+  &c&l(!) &7Ada Değerlendirmeleri: {1}
+INVALID_ROWS: '&c&l(!) &7Geçersiz satır sayısı: {0}'
+INVALID_ROLE: |
+  &c&l(!) &7Ada rolü {0} bulunamadı.
+  &c&l(!) &7Ada Rolleri: {1}
+INVALID_SCHEMATIC: '&c&l(!) &7{0} adında şematik bulunamadı.'
+INVALID_SETTINGS: |
+  &c&l(!) &7Ada ayarları {0} bulunamadı.
+  &c&l(!) &7Ada Ayarları: {1}
+INVALID_SIZE: '&c&l(!) &7Geçersiz boyut {0}.'
+INVALID_SLOT: '&c&l(!) &7Geçersiz slot {0}.'
+INVALID_TITLE: '&c&l(!) &7Geçersiz başlık girildi.'
+INVALID_TOGGLE_MODE: '&c&l(!) &7{0} açılamaz/kapatılamaz.'
+INVALID_UPGRADE: |
+  &c&l(!) &7{0} adında yükseltme bulunamadı.
+  &c&l(!) &7Yükseltmeler: {1}
+INVALID_VISIT_LOCATION: '&c&l(!) &7Bu adanın ziyaretçi konumu yok.'
+INVALID_VISIT_LOCATION_BYPASS: '&7&oBypass modunuz var, adaya ışınlanıyorsunuz...'
+INVALID_WARP: '&c&l(!) &7Geçersiz warp {0}.'
+INVALID_WORLD: '&c&l(!) &7Geçersiz dünya {0}.'
+INVITE_ANNOUNCEMENT: '&e&l(!) &7{0} {1} oyuncusunu adaya davet etti.'
+INVITE_BANNED_PLAYER: '&c&l(!) &7Bu oyuncu adadan yasaklı ve davet edilemez.'
+INVITE_TO_FULL_ISLAND: '&c&l(!) &7Adanıza daha fazla üye davet edemezsiniz.'
+ISLAND_ALREADY_CLOSED: '&c&l(!) &7Ada zaten halka kapalı.'
+ISLAND_ALREADY_EXIST: '&c&l(!) &7Bu isimde bir ada zaten mevcut.'
+ISLAND_ALREADY_OPENED: '&c&l(!) &7Ada zaten halka açık.'
+ISLAND_BANK_EMPTY: '&e&lBanka | &7Ada bankası boş.'
+ISLAND_BANK_SHOW: '&e&lBanka | &7Adanızda ${0} bulunuyor.'
+ISLAND_BANK_SHOW_OTHER: '&e&lBanka | &7{0} adasında ${1} bulunuyor.'
+ISLAND_BANK_SHOW_OTHER_NAME: '&e&lBanka | &7{0} adasında ${1} bulunuyor.'
+ISLAND_BEING_CALCULATED: '&c&l(!) &7Ada yeniden hesaplanırken bloklarla etkileşim
+  kuramazsınız!'
+ISLAND_CLOSED: '&e&l(!) &7Ada başarıyla halka kapatıldı.'
+ISLAND_CREATE_PROCESS_FAIL: '&c&l(!) &7Zaten devam eden bir ada oluşturma göreviniz
+  var.'
+ISLAND_CREATE_PROCCESS_REQUEST: '&e&l(!) &7İsteğiniz işleniyor...'
+ISLAND_FLY_DISABLED: '&e&lUçuş | &7Ada uçuşu otomatik olarak &ckapatıldı&7.'
+ISLAND_FLY_ENABLED: '&e&lUçuş | &7Ada uçuşu otomatik olarak &aaçıldı&7.'
+ISLAND_GOT_DELETED_WHILE_INSIDE: '&e&l(!) &7&oİçinde bulunduğunuz ada dağıtıldı, bu
+  yüzden spawn''a geri ışınlandınız...'
+ISLAND_GOT_PVP_ENABLED_WHILE_INSIDE: '&e&l(!) &7&oİçinde bulunduğunuz adada PVP açıldı,
+  bu yüzden spawn''a geri ışınlandınız...'
+ISLAND_HELP_FOOTER: '&e&lSuperiorSkyblock &7Ome_R tarafından geliştirildi'
+ISLAND_HELP_HEADER: '&e&lSuperiorSkyblock &7Komutlar Listesi [{0}/{1}]:'
+ISLAND_HELP_LINE: '&e/{0} &f- &7{1}'
+ISLAND_HELP_NEXT_PAGE: '&e&lSuperiorSkyblock &7Sonraki sayfa için /is help {0} kullanın.'
+ISLAND_INFO_ADMIN_BANK_LIMIT: '&e&l(!) &7Banka Limit: {0}'
+ISLAND_INFO_ADMIN_BLOCKS_LIMITS: |
+  &e&l(!) &7Blok Limitleri:
+  {0}
+ISLAND_INFO_ADMIN_BLOCKS_LIMITS_LINE: '&e&l(!) &7  {0}: {1}'
+ISLAND_INFO_ADMIN_COOP_LIMIT: '&e&l(!) &7Coop Limit: {0}'
+ISLAND_INFO_ADMIN_CROPS_MULTIPLIER: '&e&l(!) &7Ekin Büyüme Çarpanı: {0}'
+ISLAND_INFO_ADMIN_DROPS_MULTIPLIER: '&e&l(!) &7Mob Düşürme Çarpanı: {0}'
+ISLAND_INFO_ADMIN_ISLAND_EFFECTS: |
+  &e&l(!) &7Ada Etkileri:
+  {0}
+ISLAND_INFO_ADMIN_ISLAND_EFFECTS_LINE: '&e&l(!) &7  {0}: {1}'
+ISLAND_INFO_ADMIN_ENTITIES_LIMITS: |
+  &e&l(!) &7Varlık Limitleri:
+  {0}
+ISLAND_INFO_ADMIN_ENTITIES_LIMITS_LINE: '&e&l(!) &7  {0}: {1}'
+ISLAND_INFO_ADMIN_GENERATOR_RATES: |
+  &e&l(!) &7Üreteç Oranları ({1}):
+  {0}
+ISLAND_INFO_ADMIN_GENERATOR_RATES_LINE: '&e&l(!) &7  {0}: {1}% ({2})'
+ISLAND_INFO_ADMIN_ROLE_LIMITS: |
+  &e&l(!) &7Rol Limitleri:
+  {0}
+ISLAND_INFO_ADMIN_ROLE_LIMITS_LINE: '&e&l(!) &7  {0}: {1}'
+ISLAND_INFO_ADMIN_SIZE: '&e&l(!) &7Sınır Boyutu: {0}'
+ISLAND_INFO_ADMIN_SPAWNERS_MULTIPLIER: '&e&l(!) &7Spawner Çarpanı: {0}'
+ISLAND_INFO_ADMIN_TEAM_LIMIT: '&e&l(!) &7Takım Limit: {0}'
+ISLAND_INFO_ADMIN_UPGRADES: |
+  &e&l(!) &7Yükseltmeler:
+  {0}
+ISLAND_INFO_ADMIN_UPGRADE_LINE: '&e&l(!) &7  {0}: {1}'
+ISLAND_INFO_ADMIN_VALUE_SYNCED: '&a∞'
+ISLAND_INFO_ADMIN_WARPS_LIMIT: '&e&l(!) &7Warp Limit: {0}'
+ISLAND_INFO_BANK: '&e&l(!) &7Banka: {0}'
+ISLAND_INFO_BONUS: '&e&l(!) &7Değer Bonusu: {0}'
+ISLAND_INFO_BONUS_LEVEL: '&e&l(!) &7Seviye Bonusu: {0}'
+ISLAND_INFO_CREATION_TIME: '&e&l(!) &7Oluşturma Zamanı: {0}'
+ISLAND_INFO_DISCORD: '&e&l(!) &7Discord: {0}'
+ISLAND_INFO_FOOTER: ''
+ISLAND_INFO_HEADER: ''
+ISLAND_INFO_LAST_TIME_UPDATED: '&e&l(!) &7Son Güncelleme: {0} önce'
+ISLAND_INFO_LAST_TIME_UPDATED_CURRENTLY_ACTIVE: '&e&l(!) &7Son Güncelleme: &aŞimdi
+  Aktif'
+ISLAND_INFO_LEVEL: '&e&l(!) &7Seviye: {0}'
+ISLAND_INFO_LOCATION: '&e&l(!) &7Ev: {0}'
+ISLAND_INFO_NAME: '&e&l(!) &7Ad: {0}'
+ISLAND_INFO_OWNER: '&e&l(!) &7Lider: {0}'
+ISLAND_INFO_PAYPAL: '&e&l(!) &7Paypal: {0}'
+ISLAND_INFO_PLAYER_LINE: '&e&l(!) &7 - {0}'
+ISLAND_INFO_RATE: '&e&l(!) &7Değerlendirme: {0} &7({1}/5) - Toplam değerlendirmeler:
+  {2}'
+ISLAND_INFO_RATE_EMPTY_SYMBOL: '&f✧'
+ISLAND_INFO_RATE_SYMBOL: ✦
+ISLAND_INFO_RATE_ONE_COLOR: '&4'
+ISLAND_INFO_RATE_TWO_COLOR: '&6'
+ISLAND_INFO_RATE_THREE_COLOR: '&e'
+ISLAND_INFO_RATE_FOUR_COLOR: '&a'
+ISLAND_INFO_RATE_FIVE_COLOR: '&2'
+ISLAND_INFO_ROLES: |
+  &e&l(!) &7{0}s:
+  {1}
+ISLAND_INFO_VISITORS_COUNT: '&e&l(!) &7Ziyaretçi Sayısı: {0}'
+ISLAND_INFO_WORTH: '&e&l(!) &7Değer: {0}'
+ISLAND_OPENED: '&e&l(!) &7Ada başarıyla genele açıldı.'
+ISLAND_PREVIEW_CANCEL_DISTANCE: '&e&lÖnizleme | &7Çok uzaklaştınız ve artık önizleme
+  modundan çıktınız.'
+ISLAND_PREVIEW_CANCEL: '&e&lÖnizleme | &7Önizleme modundan çıktınız.'
+ISLAND_PREVIEW_CONFIRM_TEXT: ONAYLA
+ISLAND_PREVIEW_CANCEL_TEXT: İPTAL
+ISLAND_PREVIEW_START: |
+  &e&lÖnizleme | &7{0} adası için önizleme modunu başlattınız.
+  &e&lÖnizleme | &7&a&lONAYLA &7yeni bir ada oluşturmak için veya &c&lİPTAL &7önizleme modundan çıkmak için tıklayın.
+  &e&lÖnizleme | &7Ada'nın alanından çıkarsanız, önizleme modu otomatik olarak iptal edilecektir.
+ISLAND_PROTECTED: '&c&l(!) &7Bu ada korunuyor.'
+ISLAND_PROTECTED_OPPED: '&7&oBu kısıtlamayı kullanmak için "/is admin bypass" komutunu
+  kullanabilirsiniz.'
+ISLAND_TEAM_STATUS_FOOTER: ''
+ISLAND_TEAM_STATUS_HEADER: '&e&l(!) &7{0} adasının Üyeleri &8[&e{1}&8/&e{2}&8]&7:'
+ISLAND_TEAM_STATUS_OFFLINE: '&c(Çevrimdışı)'
+ISLAND_TEAM_STATUS_ONLINE: '&a(Çevrimiçi)'
+ISLAND_TEAM_STATUS_ROLES: '&e&l(!) &7 * [{0}] {1} {2} &7({3})'
+ISLAND_TOP_STATUS_OFFLINE: '&c(Çevrimdışı)'
+ISLAND_TOP_STATUS_ONLINE: '&a(Çevrimiçi)'
+ISLAND_WARP_PUBLIC: ''
+ISLAND_WARP_PRIVATE: '&c[Özel]'
+ISLAND_WAS_CLOSED: '&e&l(!) &7&oAdanızda kapalı olduğu için ışınlanıp spawn''a döndünüz...'
+ISLAND_WORTH_ERROR: '&c&l(!) &7Ada değerinizi hesaplamaya çalışırken beklenmeyen bir
+  hata oluştu. Sorun devam ederse yöneticilere bildirin.'
+ISLAND_WORTH_RESULT: '&e&l(!) &7Ada değeriniz {0} [Seviye {1}]'
+ISLAND_WORTH_TIME_OUT: '&c&l(!) &7Hesaplama görevinin zaman aşımına uğradı. Lütfen
+  daha sonra tekrar deneyin...'
+JOIN_ADMIN_ANNOUNCEMENT: '&e&l(!) &7{0} adanıza katıldı.'
+JOIN_ANNOUNCEMENT: '&e&l(!) &7{0} adanıza katıldı.'
+JOIN_FULL_ISLAND: '&c&l(!) &7Ada maksimum üye sayısına ulaştı.'
+JOIN_WHILE_IN_ISLAND: '&c&l(!) &7Zaten bir adanın içindesiniz.'
+JOINED_ISLAND: '&e&l(!) &7{0} adasına katıldınız.'
+JOINED_ISLAND_NAME: '&e&l(!) &7{0} adasına katıldınız.'
+JOINED_ISLAND_AS_COOP: '&e&l(!) &7Şimdi {0} adasının coop üyesiniz.'
+JOINED_ISLAND_AS_COOP_NAME: '&e&l(!) &7Şimdi {0} adasının coop üyesiniz.'
+KICK_ANNOUNCEMENT: '&e&l(!) &7{0} adasından {1} tarafından atıldı.'
+KICK_ISLAND_LEADER: '&c&l(!) &7Ada liderini atamazsınız, lütfen /is admin disband
+  kullanın.'
+KICK_PLAYERS_WITH_LOWER_ROLE: '&c&l(!) &7Sadece sizden daha düşük ada rolüne sahip
+  oyuncuları atabilirsiniz.'
+LACK_CHANGE_PERMISSION: '&c&l(!) &7Bu izni değiştirmek için değiştirmeniz gerekiyor.'
+LAST_ROLE_DEMOTE: '&c&l(!) &7Bu oyuncuyu daha fazla düşüremezsiniz.'
+LAST_ROLE_PROMOTE: '&c&l(!) &7Bu oyuncuyu daha fazla yükseltemezsiniz.'
+LEAVE_ANNOUNCEMENT: '&e&l(!) &7{0} adanızdan ayrıldı.'
+LEAVE_ISLAND_AS_LEADER: |-
+  &c&l(!) &7Ada'nızı sahibi olduğunuzda ayrılamazsınız.
+  &c&l(!) &7Sahiplik aktarma için /is transfer kullanabilirsiniz.
+LEFT_ISLAND: '&e&l(!) &7Ada''nızdan ayrıldınız.'
+LEFT_ISLAND_COOP: '&e&l(!) &7{0} adasının coop üyesiniz değil.'
+LEFT_ISLAND_COOP_NAME: '&e&l(!) &7{0} adasının coop üyesiniz değil.'
+MATERIAL_NOT_SOLID: '&c&l(!) &7Sadece katı malzeme sağlamanız gerekiyor.'
+MAXIMUM_LEVEL: '&c&l(!) &7Bu yükseltmenin maksimum seviyesi {0}.'
+MESSAGE_SENT: '&e&l(!) &7{0} adında oyuncuya mesaj başarıyla gönderildi!'
+MISSION_CANNOT_COMPLETE: '&c&l(!) &7Bu görev henüz tamamlanamıyor.'
+MISSION_NO_AUTO_REWARD: '&e&lGörev | &7{0} tamamlamak için gerekli malzemeleriniz
+  var - /is missions ile tamamlayın!'
+MISSION_NOT_COMPLETE_REQUIRED_MISSIONS: '&c&l(!) &7Bu görevden önce {0} tamamlanmalıdır.'
+MISSION_STATUS_COMPLETE: '&e&lGörev | &7{1} adasındaki {0} görev durumunu tamamlandı
+  olarak değiştirdiniz.'
+MISSION_STATUS_COMPLETE_ALL: '&e&lGörev | &7{0} adasındaki tüm görevleri tamamlandı
+  olarak değiştirdiniz.'
+MISSION_STATUS_RESET: '&e&lGörev | &7{1} adasındaki {0} görev durumunu sıfırladınız.'
+MISSION_STATUS_RESET_ALL: '&e&lGörev | &7{0} adasındaki tüm görevleri sıfırladınız.'
+MODULE_ALREADY_INITIALIZED: '&e&lModül | &7Bu modül zaten yüklendi.'
+MODULE_INFO: |
+  &e&lModül | &7{0} tarafından {1}
+  &e&lModül | &7&m--------------------
+  &e&lModül | &7{2}
+MODULE_LOADED_SUCCESS: '&e&lModül | &7{0} adlı modül başarıyla yüklendi.'
+MODULE_LOADED_FAILURE: '&e&lModül | &7{0} adlı modül yüklenemedi. Konsola daha fazla
+  bilgi için bakın.'
+MODULE_UNLOADED_SUCCESS: '&e&lModül | &7{0} adlı modül başarıyla boşaltıldı.'
+MODULES_LIST: '&fModüller ({0}): {1}'
+MODULES_LIST_MODULE_NAME: '&a{0}'
+MODULES_LIST_SEPARATOR: '&f, '
+NAME_ANNOUNCEMENT: '&e&l(!) &7{0} adınızı {1} olarak değiştirdiniz.'
+NAME_BLACKLISTED: '&c&l(!) &7Bu adı kullanamazsınız.'
+NAME_CHAT_FORMAT: '&8[&e{0}&8] &r'
+NAME_SAME_AS_PLAYER: '&c&l(!) &7Oyuncu adlarını ada adları olarak kullanamazsınız.'
+NAME_TOO_LONG: '&c&l(!) &7Ada adları en fazla 16 karakter olabilir.'
+NAME_TOO_SHORT: '&c&l(!) &7Ada adları en az 3 karakter olmalıdır.'
+NO_BAN_PERMISSION: '&c&l(!) &7Oyuncuları yasaklamak için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_CLOSE_BYPASS: '&c&l(!) &7Ada genele açık değil.'
+NO_CLOSE_PERMISSION: '&c&l(!) &7Ada''ı genele kapatacak için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_COMMAND_PERMISSION: '&fBilinmeyen komut. Yardım için "/help" kullanın.'
+NO_COOP_PERMISSION: '&c&l(!) &7Coop üyesi ekleyebilmek için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_DELETE_WARP_PERMISSION: '&c&l(!) &7Warp''ları silmek için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_DEMOTE_PERMISSION: '&c&l(!) &7Oyuncuları düşürebilmek için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_DEPOSIT_PERMISSION: '&c&l(!) &7Ada bankasına para yatırabilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_DISBAND_PERMISSION: '&c&l(!) &7Ada''ınızı kalıcı olarak çözmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_EXPEL_PERMISSION: '&c&l(!) &7Ada''ınızdan oyuncuları atabilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_INVITE_PERMISSION: '&c&l(!) &7Oyuncuları davet edebilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_ISLAND_CHEST_PERMISSION: '&c&l(!) &7Ada sandığına erişebilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_ISLAND_INVITE: '&c&l(!) &7Bu adanızdan davet bulunamadı.'
+NO_ISLANDS_TO_PURGE: '&c&l(!) &7Temizlemek için ada yok.'
+NO_KICK_PERMISSION: '&c&l(!) &7Oyuncuları atabilmek için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_MORE_DISBANDS: '&c&l(!) &7Daha fazla ada temizleyemezsiniz.'
+NO_MORE_WARPS: '&c&l(!) &7Ada''ınızda daha fazla warp olamaz.'
+NO_NAME_PERMISSION: '&c&l(!) &7Ada adınızı değiştiremezsiniz.'
+NO_OPEN_PERMISSION: '&c&l(!) &7Ada''ı genele açmak için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_PERMISSION_CHECK_PERMISSION: '&c&l(!) &7İzinler hakkında bilgi almak için en az
+  {0} rolünde olmanız gerekiyor.'
+NO_PROMOTE_PERMISSION: '&c&l(!) &7Oyuncuları yükseltmek için en az {0} rolünde olmanız
+  gerekiyor.'
+NO_RANKUP_PERMISSION: '&c&l(!) &7Yükseltmeleri artırabilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_RATINGS_PERMISSION: '&c&l(!) &7Değerlendirmeleri kontrol etmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_SET_BIOME_PERMISSION: '&c&l(!) &7Ada biomini değiştirebilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_SET_DISCORD_PERMISSION: '&c&l(!) &7Ada discord adresini değiştirebilmek için en
+  az {0} rolünde olmanız gerekiyor.'
+NO_SET_HOME_PERMISSION: '&c&l(!) &7Ada''ınızın evini ayarlayabilmek için en az {0}
+  rolünde olmanız gerekiyor.'
+NO_SET_PAYPAL_PERMISSION: '&c&l(!) &7Ada paypal e-posta adresini değiştirebilmek için
+  en az {0} rolünde olmanız gerekiyor.'
+NO_SET_ROLE_PERMISSION: '&c&l(!) &7Oyuncuların rollerini ayarlayabilmek için en az
+  {0} rolünde olmanız gerekiyor.'
+NO_SET_SETTINGS_PERMISSION: '&c&l(!) &7Ada ayarlarını değiştirebilmek için en az {0}
+  rolünde olmanız gerekiyor.'
+NO_SET_WARP_PERMISSION: '&c&l(!) &7Ada warplerini ayarlayabilmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NO_TRANSFER_PERMISSION: '&c&l(!) &7Lidera aktırmak için adanızın lideriniz olmanız
+  gerekiyor.'
+NO_UNCOOP_PERMISSION: '&c&l(!) &7Oyuncuları coop üyesinden kaldırabilmek için en az
+  {0} rolünde olmanız gerekiyor.'
+NO_UPGRADE_PERMISSION: '&c&l(!) &7Başka bir seviyeye yükseltmek için yetersiz izininiz
+  var.'
+NO_WITHDRAW_PERMISSION: '&c&l(!) &7Ada bankasından para çekmek için en az {0} rolünde
+  olmanız gerekiyor.'
+NOT_ENOUGH_MONEY_TO_DEPOSIT: '&c&l(!) &7Ada bankanıza {0} dolar yatıramazsınız.'
+NOT_ENOUGH_MONEY_TO_UPGRADE: '&c&l(!) &7Para yetersiz.'
+NOT_ENOUGH_MONEY_TO_WARP: '&c&l(!) &7Ada warplerini kullanmak için para yetersiz.'
+OPEN_MENU_WHILE_SLEEPING: '&7&oMenülerle etkileşime geçmek için çok yorgun musunuz?'
+PANEL_TOGGLE_OFF: |-
+  &e&lPanel | &7Ada paneli &cOFF&7 olarak değiştirildi.
+  &e&lPanel | &7/is komutu adanıza ışınlayacaktır.
+PANEL_TOGGLE_ON: |-
+  &e&lPanel | &7Ada paneli &aON&7 olarak değiştirildi.
+  &e&lPanel | &7/is komutu paneli size açacaktır.
+PERMISSION_CHANGED: '&e&l(!) &7{0} adasının {1} izni başarıyla güncellendi.'
+PERMISSION_CHANGED_NAME: '&e&l(!) &7{0} adasının {1} izni başarıyla güncellendi.'
+PERMISSION_CHANGED_ALL: '&e&l(!) &7{0} adasının izinleri başarıyla güncellendi.'
+PERSISTENT_DATA_EMPTY: '&c&l(!) &7Sorgunuz için veri bulunamadı.'
+PERSISTENT_DATA_MODIFY: '&e&lVeri | &7{0} için {1}: {2} başarıyla veri ayarlandı'
+PERSISTENT_DATA_SHOW: '&e&lVeri | &7{0} için &f{{1}}'
+PERSISTENT_DATA_SHOW_PATH: '&b{0}&f: '
+PERSISTENT_DATA_SHOW_SPACER: '&f, '
+PERSISTENT_DATA_SHOW_VALUE: '&6{0}&c{1}&f'
+PERSISTENT_DATA_REMOVED: '&e&lVeri | &7{0} için yol {1} başarıyla veri kaldırıldı.'
+PERMISSIONS_RESET_PLAYER: '&e&l(!) &7{0} için tüm izinler başarıyla varsayılı değerlere
+  geri yüklendi!'
+PERMISSIONS_RESET_ROLES: '&e&l(!) &7Ada''ınızın tüm izinleri başarıyla varsayılı değerlere
+  geri yüklendi!'
+PLACEHOLDER_NO: Hayır
+PLACEHOLDER_YES: Evet
+PLAYER_ALREADY_BANNED: '&c&l(!) &7Bu oyuncu zaten yasaklandı.'
+PLAYER_ALREADY_COOP: '&c&l(!) &7Bu oyuncu zaten coop.'
+PLAYER_ALREADY_IN_ISLAND: '&c&l(!) &7Bu oyuncu zaten bir adanın içinde.'
+PLAYER_ALREADY_IN_ROLE: '&c&l(!) &7{0} zaten {1} rolünde.'
+PLAYER_EXPEL_BYPASS: '&c&l(!) &7Bu kullanıcı adanızdan atılamaz.'
+PLAYER_JOIN_ANNOUNCEMENT: '&e&l(!) &7{0} sunucuya katıldı.'
+PLAYER_NOT_BANNED: '&c&l(!) &7Bu oyuncu yasaklanmamış.'
+PLAYER_NOT_COOP: '&c&l(!) &7Bu oyuncu coop değil.'
+PLAYER_NOT_INSIDE_ISLAND: '&c&l(!) &7Bu oyuncu adanızın içinde değil.'
+PLAYER_NOT_ONLINE: '&c&l(!) &7Bu oyuncu çevrimdışı!'
+PLAYER_QUIT_ANNOUNCEMENT: '&e&l(!) &7{0} sunucudan ayrıldı.'
+PROMOTE_PLAYERS_WITH_LOWER_ROLE: '&c&l(!) &7Sadece sizden daha düşük ada rolüne sahip
+  oyuncuları yükseltebilirsiniz.'
+PROMOTED_MEMBER: '&e&l(!) &7{0} adasındaki {1} rolüne {0} adasındaki {1} rolüne yükseltmediniz.'
+PURGE_CLEAR: '&e&l(!) &7Tüm kuyruklanan adalar temizlendi.'
+PURGED_ISLANDS: |-
+  &e&l(!) &7{0} ada sunucu yeniden başlatıldığında temizlenecek.
+  &e&l(!) &7/is admin purge cancel komutu ile her zaman iptal edebilirsiniz.
+RANKUP_SUCCESS: '&e&l(!) &7{0} adasındaki {1} yükseltme seviyesi başarıyla güncellendi.'
+RANKUP_SUCCESS_ALL: '&e&l(!) &7{0} adasındaki tüm yükseltme seviyeleri başarıyla güncellendi.'
+RANKUP_SUCCESS_NAME: '&e&l(!) &7{0} adasındaki {1} yükseltme seviyesi başarıyla güncellendi.'
+RATE_ANNOUNCEMENT: '&e&l(!) &7{0} adanızı {1} puanlıyor!'
+RATE_CHANGE_OTHER: '&e&l(!) &7{0} adasının değerlendirmesini {1} olarak değiştirdiniz.'
+RATE_OWN_ISLAND: '&c&l(!) &7Kendi adanızı değerlendiremezsiniz.'
+RATE_REMOVE_ALL: '&e&l(!) &7{0} adasının tüm değerlendirmeleri başarıyla kaldırıldı.'
+RATE_REMOVE_ALL_ISLANDS: '&e&l(!) &7Tüm adaların tüm değerlendirmeleri başarıyla kaldırıldı.'
+RATE_SUCCESS: '&e&l(!) &7Bu adayı {0} puanla değerlendirdiniz!'
+REACHED_BLOCK_LIMIT: '&e&lYükseltmeler | &7Ada''ınızın {0} blok limitine ulaştınız.'
+REACHED_ENTITY_LIMIT: '&e&lYükseltmeler | &7Ada''ınızın {0} varlık limitine ulaştınız.'
+RECALC_ALREADY_RUNNING: '&c&l(!) &7Ada zaten yeniden hesaplanıyor.'
+RECALC_ALREADY_RUNNING_OTHER: '&c&l(!) &7Bu ada zaten yeniden hesaplanıyor.'
+RECALC_ALL_ISLANDS: '&e&l(!) &7Tüm adaları yeniden hesaplıyorum...'
+RECALC_ALL_ISLANDS_DONE: '&e&l(!) &7Tüm adalar başarıyla yeniden hesaplandı.'
+RECALC_PROCCESS_REQUEST: '&e&l(!) &7İsteğinizi işliyorum...'
+RELOAD_COMPLETED: '&e&l(!) &7Yeniden yükleme tamamlandı!'
+RELOAD_PROCCESS_REQUEST: '&e&l(!) &7Yapılandırmaları yeniden yüklemeye başlıyorum...'
+REVOKE_INVITE_ANNOUNCEMENT: '&e&l(!) &7{0} adanıza {1} davetini iptal etti.'
+RESET_WORLD_SUCCEED: '&e&l(!) &7{0} adasındaki {1} dünyası başarıyla sıfırlandı.'
+RESET_WORLD_SUCCEED_ALL: '&e&l(!) &7{0} adasındaki tüm dünyalar başarıyla sıfırlandı.'
+RESET_WORLD_SUCCEED_NAME: '&e&l(!) &7{0} adasındaki {1} dünyası başarıyla sıfırlandı.'
+SAME_NAME_CHANGE: '&c&l(!) &7Ada adınızı mevcut adanız adından farklı bir ad olarak
+  girin.'
+SCHEMATIC_LEFT_SELECT: '&e&lŞemalar | &7Pozisyon #2 ({0}) seçildi'
+SCHEMATIC_NOT_READY: '&c&l(!) &7İki pozisyon seçmediniz.'
+SCHEMATIC_PROCCESS_REQUEST: '&e&lŞemalar | &7İsteğinizi işliyorum...'
+SCHEMATIC_READY_TO_CREATE: |
+  &e&lŞemalar | &7İki pozisyon seçtiniz. /is admin schematic <ad> komutunu çalıştırarak yeni bir şemayı oluşturun.
+  &e&lŞemalar | &7Komutu çalıştırmadan önce teleportasyon konumunda durun.
+SCHEMATIC_RIGHT_SELECT: '&e&lŞemalar | &7Pozisyon #1 ({0}) seçildi'
+SCHEMATIC_SAVED: '&e&lŞemalar | &7Şema başarıyla kaydedildi!'
+SELF_ROLE_CHANGE: '&c&l(!) &7Kendi rolünüzü değiştiremezsiniz.'
+SET_UPGRADE_LEVEL: '&e&lYükseltmeler | &7{0} adasındaki {1} yükseltme seviyesi başarıyla
+  güncellendi.'
+SET_UPGRADE_LEVEL_NAME: '&e&lYükseltmeler | &7{0} adasındaki {1} yükseltme seviyesi
+  başarıyla güncellendi.'
+SET_WARP: '&e&l(!) &7{0} adasına başarıyla yeni bir warp oluşturuldu.'
+SET_WARP_OUTSIDE: '&c&l(!) &7Ada dışında warpler ayarlayamazsınız.'
+SETTINGS_UPDATED: '&e&l(!) &7{0} adasının ayarları {1} olarak güncellendi.'
+SETTINGS_UPDATED_NAME: '&e&l(!) &7{0} adasının ayarları {1} adasına güncellendi.'
+SETTINGS_UPDATED_ALL: '&e&l(!) &7{0} adasının ayarları tüm adalara güncellendi.'
+SIZE_BIGGER_MAX: '&c&l(!) &7Ada boyutunu maksimum ada boyutundan büyük ayarlayamazsınız.'
+SPAWN_TELEPORT_SUCCESS: '&e&lSpawn | &7{0} adasına başarıyla spawn ışınlandı.'
+SPAWN_SET_SUCCESS: '&e&lSpawn | &7Spawn konumunuzu {0} olarak güncellediniz.'
+SPY_TEAM_CHAT_FORMAT: '&7[Sesli Çatışma] &e[{0}] {1}&f: &7{2}'
+SYNC_UPGRADES: '&e&lYükseltmeler | &7{0} adasının tüm yükseltme değerleri başarıyla
+  senkronize edildi.'
+SYNC_UPGRADES_ALL: '&e&lYükseltmeler | &7Tüm adaların tüm yükseltme değerleri başarıyla
+  senkronize edildi.'
+SYNC_UPGRADES_NAME: '&e&lYükseltmeler | &7{0} adasının tüm yükseltme değerleri başarıyla
+  senkronize edildi.'
+TEAM_CHAT_FORMAT: '&e[{0}] {1}&f: &7{2}'
+TELEPORT_LOCATION_OUTSIDE_ISLAND: '&c&l(!) &7Ada''ınızın içinde değilsiniz.'
+TELEPORT_OUTSIDE_ISLAND: '&c&l(!) &7Koruma alanınızın dışına ışınlanamazsınız.'
+TELEPORT_WARMUP: '&7&o{0} saniye içinde ışınlanacaksınız... Hareket etmeyin!'
+TELEPORT_WARMUP_CANCEL: '&7&oHareket ettiniz ve böylece ışınlanma iptal edildi.'
+TITLE_SENT: '&e&l(!) &7{0} adında oyuncuya başlık gönderildi!'
+TELEPORTED_FAILED: '&e&l(!) &7Bu adanın güvenli blokları yok gibi görünüyor. Lütfen
+  bir personel üyesine bildirin.'
+TELEPORTED_SUCCESS: '&e&l(!) &7Ada''ınıza ışınlandınız.'
+TELEPORTED_TO_WARP: '&e&l(!) &7Bu ada warp''a ışınlandınız.'
+TELEPORTED_TO_WARP_ANNOUNCEMENT: '&e&l(!) &7{0} adında oyuncu {1} ada warp''a ışınlandı.'
+TOGGLED_BYPASS_OFF: '&e&lBypass | &7Bypass modu &cOFF&7 olarak değiştirildi.'
+TOGGLED_BYPASS_ON: '&e&lBypass | &7Bypass modu &aON&7 olarak değiştirildi.'
+TOGGLED_FLY_OFF: '&e&lUçma | &7Ada uçma özelliği &cOFF&7 olarak değiştirildi.'
+TOGGLED_FLY_ON: '&e&lUçma | &7Ada uçma özelliği &aON&7 olarak değiştirildi.'
+TOGGLED_SCHEMATIC_OFF: '&e&lŞemalar | &7Şema modu &cOFF&7 olarak değiştirildi.'
+TOGGLED_SCHEMATIC_ON: |-
+  &e&lŞemalar | &7Şema modu &aON&7 olarak değiştirildi.
+  &e&lŞemalar | &7Altın kılıf kullanarak bir alan seçin.
+TOGGLED_SPY_OFF: '&e&lSesli Çatışma | &7Sesli çatışma modu &cOFF&7 olarak değiştirildi.'
+TOGGLED_SPY_ON: '&e&lSesli Çatışma | &7Sesli çatışma modu &aON&7 olarak değiştirildi.'
+TOGGLED_STACKED_BLOCKS_OFF: '&e&lYığılmış Bloklar | &7Yığılmış blok yerleşimleri &cOFF&7
+  olarak değiştirildi.'
+TOGGLED_STACKED_BLOCKS_ON: '&e&lYığılmış Bloklar | &7Yığılmış blok yerleşimleri &aON&7
+  olarak değiştirildi.'
+TOGGLED_TEAM_CHAT_OFF: '&e&lSohbet | &7Takım sohbet modu &cOFF&7 olarak değiştirildi.'
+TOGGLED_TEAM_CHAT_ON: '&e&lSohbet | &7Takım sohbet modu &aON&7 olarak değiştirildi.'
+TOGGLED_WORLD_BORDER_OFF: '&e&lSınır | &7Dünya sınırı &cOFF&7 olarak değiştirildi.'
+TOGGLED_WORLD_BORDER_ON: '&e&lSınır | &7Dünya sınırı &aON&7 olarak değiştirildi.'
+TRANSFER_ADMIN: '&e&l(!) &7{0} adasının liderliğini {1} adına aktırdınız.'
+TRANSFER_ADMIN_ALREADY_LEADER: '&c&l(!) &7{0} adasının lideri zaten kendi adasınız.'
+TRANSFER_ADMIN_DIFFERENT_ISLAND: '&c&l(!) &7Bu oyuncular aynı adalarda değil.'
+TRANSFER_ADMIN_NOT_LEADER: '&c&l(!) &7Bu oyuncu hiçbir adanın lideri değil.'
+TRANSFER_ALREADY_LEADER: '&c&l(!) &7Bu adanız zaten lideriniz.'
+TRANSFER_BROADCAST: '&e&l(!) &7Ada''ınızın liderliği {0} adına aktırıldı.'
+UNBAN_ANNOUNCEMENT: '&e&l(!) &7{0} adasından {1} tarafından yasaktan çıkarıldı.'
+UNCOOP_ANNOUNCEMENT: '&e&l(!) &7{0} adasından {1} adında bir coop üyesi kaldırıldı.'
+UNCOOP_AUTO_ANNOUNCEMENT: '&e&l(!) &7Ada üyeleri çevrimdışı olduğu için otomatik olarak
+  un-cooped edildiniz.'
+UNCOOP_LEFT_ANNOUNCEMENT: '&e&l(!) &7{0} oyunu bıraktı ve artık coop üyesi değil.'
+UNIGNORED_ISLAND: '&e&l(!) &7{0} adası artık üst adalardan yoksayıldı.'
+UNIGNORED_ISLAND_NAME: '&e&l(!) &7{0} adası artık üst adalardan yoksayıldı.'
+UNLOCK_WORLD_ANNOUNCEMENT: '&e&lDünyalar | &7{0} dünyanız kilidi açıldı!'
+UNSAFE_WARP: '&e&l(!) &7&oBu warp güvenli görünmüyor. Lütfen başka bir warp deneyin.'
+UPDATED_PERMISSION: '&e&l(!) &7{0} adasının izinleri güncellendi.'
+UPDATED_SETTINGS: '&e&l(!) &7Ada ayarlarınız {0} olarak güncellendi.'
+UPGRADE_COOLDOWN_FORMAT: '&c&l(!) &7Tekrar yükseltmek için {0} süresi dolmadan önce
+  bekleyin.'
+VISITOR_BLOCK_COMMAND: '&c&l(!) &7Diğer adalarda bu komutu kullanamazsınız.'
+WARP_ALREADY_EXIST: '&c&l(!) &7Bu ada adıyla bir warp zaten mevcut.'
+WARP_CATEGORY_ICON_NEW_LORE: |
+  &e&lWarp'lar | &7Yeni bir lore girin (İptal etmek için "-iptal" yazın):
+  &e&lWarp'lar | &7Satırları kullanıcı tanımlı ayırıcılarla ayırabilirsiniz.
+WARP_CATEGORY_ICON_NEW_NAME: '&e&lWarp''lar | &7Ad girin (İptal etmek için "-iptal"
+  yazın):'
+WARP_CATEGORY_ICON_NEW_TYPE: '&e&lWarp''lar | &7Yeni bir malzeme türü girin (İptal
+  etmek için "-iptal" yazın):'
+WARP_CATEGORY_ICON_UPDATED: '&e&lWarp''lar | &7Kategori ikonu başarıyla güncellendi.'
+WARP_CATEGORY_ILLEGAL_NAME: '&c&l(!) &7Warp kategori adları boş olamaz.'
+WARP_CATEGORY_NAME_TOO_LONG: '&c&l(!) Warp kategori adları en fazla 255 karakter olabilir.'
+WARP_CATEGORY_SLOT: '&e&lWarp''lar | &7Yeni bir yuva girin (İptal etmek için "-iptal"
+  yazın):'
+WARP_CATEGORY_SLOT_ALREADY_TAKEN: '&c&l(!) &7Bu yuva başka bir kategori tarafından
+  alınmış.'
+WARP_CATEGORY_SLOT_SUCCESS: '&e&lWarp''lar | &7Kategori yuvası başarıyla {0} olarak
+  değiştirildi.'
+WARP_CATEGORY_RENAME: '&e&lWarp''lar | &7Yeni ad girin (İptal etmek için "-iptal"
+  yazın):'
+WARP_CATEGORY_RENAME_ALREADY_EXIST: '&c&l(!) &7Bu ad zaten başka bir kategori tarafından
+  alınmış.'
+WARP_CATEGORY_RENAME_SUCCESS: '&e&lWarp''lar | &7Kategori başarıyla {0} olarak yeniden
+  adlandırıldı.'
+WARP_ICON_NEW_LORE: |
+  &e&lWarp'lar | &7Yeni bir lore girin (İptal etmek için "-iptal" yazın):
+  &e&lWarp'lar | &7Satırları kullanıcı tanımlı ayırıcılarla ayırabilirsiniz.
+WARP_ICON_NEW_NAME: '&e&lWarp''lar | &7Ad girin (İptal etmek için "-iptal" yazın):'
+WARP_ICON_NEW_TYPE: '&e&lWarp''lar | &7Yeni bir malzeme türü girin (İptal etmek için
+  "-iptal" yazın):'
+WARP_ICON_UPDATED: '&e&lWarp''lar | &7Warp ikonu başarıyla güncellendi.'
+WARP_ILLEGAL_NAME: '&c&l(!) &7Warp adları boş olamaz.'
+WARP_LOCATION_UPDATE: '&e&lWarp''lar | &7Warp konumunuz başarıyla sizin konumunuza
+  güncellendi.'
+WARP_NAME_TOO_LONG: '&c&l(!) Warp adları en fazla 255 karakter olabilir.'
+WARP_PUBLIC_UPDATE: '&e&lWarp''lar | &7Warp başarıyla genele açıldı.'
+WARP_PRIVATE_UPDATE: '&e&lWarp''lar | &7Warp başarıyla genele kapandı.'
+WARP_RENAME: '&e&lWarp''lar | &7Yeni ad girin (İptal etmek için "-iptal" yazın):'
+WARP_RENAME_ALREADY_EXIST: '&c&l(!) &7Bu ad zaten başka bir warp tarafından alınmış.'
+WARP_RENAME_SUCCESS: '&e&lWarp''lar | &7Warp başarıyla {0} olarak yeniden adlandırıldı.'
+WITHDRAW_ALL_MONEY: |-
+  &e&lBanka | &7Ada bankanızda sadece {0} dolar var.
+  &e&lBanka | &7&oTüm para çekiliyor..."
+WITHDRAW_ANNOUNCEMENT: '&e&lBanka | &7{0} adasından ${1} para çekildi!'
+WITHDRAW_ERROR: '&c&l(!) &7{0}.'
+WITHDRAWN_MONEY: '&e&lBanka | &7{1} adasından ${0} para çektiniz!'
+WITHDRAWN_MONEY_NAME: '&e&lBanka | &7{1} adasından ${0} para çektiniz!'
+WORLD_NOT_ENABLED: '&e&lDünyalar | &7Bu dünya sunucuda etkin değil.'
+WORLD_NOT_UNLOCKED: '&e&lDünyalar | &7{0} dünyanız kilidi açılmamış!'
